@@ -1,0 +1,26 @@
+{
+  "name": "Моё ТВ",
+  "version": "1.0.0",
+  "parameter": "menu:request:interaction:init@{PREFIX}{SERVER}/menu.json",
+  "pages": [
+    {
+      "items": [
+        {
+          "title": "Lampa",
+          "icon": "movie",
+          "action": "link:http://lampa.mx"
+        },
+        {
+          "title": "Zona",
+          "icon": "play-circle-outline",
+          "action": "link:https://w140.zona.plus"
+        },
+        {
+          "title": "GetsTV",
+          "icon": "tv",
+          "action": "link:http://getstv.com"
+        }
+      ]
+    }
+  ]
+}
